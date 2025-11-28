@@ -56,4 +56,6 @@ public class Booking {
 
     @Column(nullable = false)
     private BigDecimal bookingPrice; // Giá cuối cùng tại thời điểm đặt
+
+
 }
